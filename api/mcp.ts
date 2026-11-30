@@ -1,5 +1,5 @@
-import { authorized } from "../src/auth.ts";
-import { listCampaigns, findCampaignsByUrl } from "../src/google.ts";
+import { authorized } from "../src/auth.js";
+import { listCampaigns, findCampaignsByUrl } from "../src/google.js";
 const tools = [
  {name:"list_campaigns",description:"List Google Ads campaigns (read only).",inputSchema:{type:"object",properties:{},additionalProperties:false},annotations:{readOnlyHint:true}},
  {name:"find_campaigns_by_url",description:"Find ads with matching configured final URLs. Does not cover all dynamic destinations or Performance Max asset groups.",inputSchema:{type:"object",properties:{url:{type:"string",maxLength:2048}},required:["url"],additionalProperties:false},annotations:{readOnlyHint:true}}
