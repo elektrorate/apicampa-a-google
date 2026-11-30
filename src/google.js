@@ -16,7 +16,7 @@ async function accessToken() {
   if (typeof data.access_token !== "string") throw new Error("Missing access token");
   return data.access_token;
 }
-async function search(query) {
+export async function search(query) {
   const id = required("GOOGLE_ADS_CUSTOMER_ID");
   const manager = required("GOOGLE_ADS_LOGIN_CUSTOMER_ID");
   const version = required("GOOGLE_ADS_API_VERSION");
