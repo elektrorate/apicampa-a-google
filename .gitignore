@@ -1,0 +1,8 @@
+.env
+.env.*
+!.env.example
+node_modules/
+.next/
+.vercel/
+*credentials*.json
+client_secret*.json
