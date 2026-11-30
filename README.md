@@ -1,3 +1,6 @@
 # Google Ads read-only connector
 
 Initial scaffold. No credentials or account IDs belong in this repository. Configure secrets in the hosting environment only. This is not yet an authenticated MCP server. Before deployment, implement and test MCP transport and client authentication, Google OAuth token acquisition, API access and account-scoped queries. Never expose a Google refresh token to clients.
+
+## V0.2.0
+Node.js 22+ prototype with Vercel function api/mcp.ts, fixed GAQL SELECT queries, Google OAuth refresh and private bearer authentication. Run npm test using Node 22+. Configure all variables privately, including a random MCP_ACCESS_TOKEN of at least 32 characters. Never commit credentials. The bearer interface is for controlled integration testing only: ChatGPT-compatible OAuth discovery, authorization and transport interoperability must be implemented and verified before connecting. No deployment or real Google Ads access has been validated. URL matching covers configured ad-level final URLs only, not all dynamic destinations, keyword overrides or Performance Max asset groups. Query result limits may omit matches. Verify current API version and developer access requirements before deployment.
